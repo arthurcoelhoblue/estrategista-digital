@@ -1,60 +1,18 @@
-# Estratégia v2 — pós-voz e pré-diagnóstico de perfis
-
-**Status:** base estratégica ativa · aguarda diagnóstico IG/LI para ajuste fino  
-**Data:** 2026-08-01
-
-## O que mudou da v1 para a v2
-
-1. **Voz corrigida pelo corpus real** — não usar frase curta artificial; falar encadeado como Arthur fala
-2. **Metáforas proprietárias viram ativo de marca** — trilho/trem, Banco Imobiliário, marmita vegetariana
-3. **LinkedIn deixa de ser “apoio vago”** — vira canal de reativação operado por equipe com playbook
-4. **Norte de negócio explícito** — seguidor é KPI auxiliar; conversa com investidor é KPI principal
-5. **Higiene de dados** — corpus de terapia/pessoal fora de qualquer pipeline
-
-## Posicionamento em uma linha
-
-Sócio-operador de tokenização regulada que traduz mercado, risco e estrutura para quem tem capital e exige critério.
-
-## Mensagens-mãe (usar e reusar)
-
-1. Tokenização é **trilho**, não magia — o trem continua sendo o mercado financeiro.
-2. Transparência inclui falar de **default e o que mata deal** — é isso que gera confiança high ticket.
-3. High ticket não se conquista com hype; se conquista com **due diligence compreensível**.
-4. O erro do mercado é vender marmita pra quem não é vegetariano — **qualificação é respeito**.
-5. Regulado ≠ sem risco. Regulado = **regras do jogo claras**.
-
-## Cascata de canais
-
-```
-Podcast / Colab (alcance qualificado)
-        ↓
-Instagram Reels (crescimento + prova)
-        ↓
-Stories / DM (relação)
-        ↓
-LinkedIn (autoridade B2B / reforço)
-        ↓
-WhatsApp / time comercial (fechamento)
-```
-
-## Calendário temático (Ago–Dez)
-
-| Mês | Tema-guia |
-|-----|-----------|
-| Ago | Fundação: bio, manifesto, lote 1, diagnóstico, primeiras séries |
-| Set | Bastidor de operações + colabs Michel + 1 podcast |
-| Out | Risco, garantia, default — confiança radical · checkpoint 15/out |
-| Nov | Aceleração do que performa + ads + LI em ritmo |
-| Dez | Retrospectiva de tese + prova social + push final 20k |
-
-## Séries recomendadas (nomes internos)
-
-1. **Por dentro do deal** — o que olhamos antes de estruturar
-2. **Na prática** — notícia da semana traduzida
-3. **Marmita certa** — qualificação / anti-hype
-4. **Trilho e trem** — educação tokenização sem infantilizar
-5. **Pergunta de investidor** — responde dúvida real (sem recomendação individual)
-
-## Próxima revisão da v2
-
-Depois do diagnóstico Fase 0 dos perfis (`diagnostico-fase0-arthur.md`).
+<!-- synced-from-drive id=1LV-N0MkeAtYE92tYO6LChXMnoWzQXYH5Y-qEPr_wFzY name="Estratégia v2 — Rumo aos 20k (aprovada 31/07/2026)" modified=2026-07-31T14:52:11.498Z -->
+Estratégia v2 — Rumo aos 20k (aprovada 31/07/2026)
+1. Arquitetura: dois motores, uma marca
+Posicionamento único: o CEO que mostra o mercado por dentro. Operador-conselheiro com disciplina narrativa (sem personagem, sem ruído) e opinião assinada. Fala para o investidor qualificado brasileiro, no Brasil e no exterior. A vida na Europa é cenário, nunca tema. Motor A LinkedIn: leads agora (60 dias). 15.899 seguidores que já são o ICP. Missão: acordar a audiência e converter atenção em conversa. Motor B Instagram: o placar dos 20k. Reposicionamento + motor de descoberta (Reels, colabs, convite à base Tokeniza). Funil unificado: Carta do Investidor + Close Friends Sala do Investidor. Estrela-guia: leads qualificados/mês. Fundo de funil: conversa e alocação, nunca curso.
+2. Ativos prontos (aplicar em 3 dias)
+HEADLINE LI: CEO da Tokeniza | 1ª plataforma de tokenização autorizada pela CVM | +10.000 investidores | Crédito com garantia real (validar termo com jurídico) SOBRE LI (novo): texto completo no arquivo estrategia-v2 da conversa; sai "democratizar para todos os perfis", entra leitor qualificado + tese + CTA CARTA; projetos paralelos em 1 linha. IG NOME: Arthur Coelho | Investimentos Alternativos IG BIO: CEO da Tokeniza. 1ª plataforma de tokenização autorizada pela CVM. +10 mil investidores / Crédito com garantia real, fora da prateleira dos bancos / Da Europa, investindo no Brasil / Peça a Carta do Investidor MANIFESTO (vídeo zero, 60s, colab com @tokeniza, fixado): "Muito prazer. Meu nome é Arthur Coelho. Por muito tempo este perfil foi só sobre a minha vida. Isso muda hoje..." (roteiro completo no arquivo da conversa) CONVITE BASE TOKENIZA (até 15/08): e-mail/WhatsApp convidando os 10 mil+ investidores a seguir os perfis e pedir a CARTA.
+3. Motor A — LinkedIn (60 dias)
+3 posts/semana (ter 12h30, qui 8h30, sex 12h30 Brasília): 2 textos-tese + 1 carrossel "Leitura da Semana". Mecânicas: toda publicação termina com pergunta · responder 100% dos comentários em 2h · 15 comentários estratégicos/semana em perfis que o ICP lê · DM de relacionamento para quem reage 2+ (15 conversas novas/semana). Metas: impressões/dia 29 → 150 (30d) → 500 (60d) → 1.000 (90d) · comentários/post 0 → 10+ · conversas DM 100 acum. em 90d · Carta 300 assinantes em 90d.
+4. Motor B — Instagram (até dezembro)
+3-4 Reels/semana + stories diários + 1 carrossel + enquete de triagem semanal. Gravação: 1 bloco de 90 min (sex/sáb). Formatos: série âncora POR DENTRO (comentário de mercado com tese, melhor formato validado: 46% não seguidores) · bastidor com números · jornada de dono (1 a cada 3-4) · zero trends e motivacional solto. Alavancas não negociáveis: convite base Tokeniza até 15/08 · 2 colabs/mês (Tokeniza, Michel, elas_tokenizam, 1 criador/mês a partir de set; 1-2 podcasts/mês) · impulsionamento regra 1/10 (R$ 500-1.500 por vencedor). Marcos: ago 2.500 · set 5.000 · out 9.000 · nov 14.000 · dez 20.000. Checkpoint 15/10 (abaixo de 6.000: plano B). Sem alavancas: 8-11 mil.
+5. Semana-padrão
+Seg: pauta pronta chega + texto LI 12h30 + stories/enquete · Ter: Reel Por Dentro 18h30 + comentários LI · Qua: stories + comentários LI · Qui: texto LI 8h30 + Reel 12h30 · Sex: carrossel nos 2 canais + Radar Atlas + 3 prints de métricas + gravação do lote · Sáb: Reel jornada (quinzenal) · Dom: descanso. Tempo do Arthur: ~90 min gravação + 60 min LinkedIn + 30 min stories/semana.
+6. Ritual e automação
+Segunda 8h Madri: pauta completa (4 roteiros + 2 textos LI + carrossel + stories). Sexta: 3 prints → leitura e ajuste. Dia 1º: checkpoint mensal (primeiro: 01/09). Painel de métricas na pasta (1 linha/semana, metas pré-preenchidas). Loop Atlas: export pendente; decisões approved/descartado quando chegar.
+7. Compliance
+Educação separada de oferta; oferta só na página da plataforma. Nunca prometer rentabilidade; média histórica com disclaimer. Validar termo da autorização CVM e roteiros com números. CVM 88 limita varejo: argumento estrutural do foco em qualificados.
+8. Primeiros 14 dias
+D1: fuso IG + nome/bio + headline/Sobre novos · D2: post LI com pergunta + comentários · D3: gravação manifesto + Lote 1 · D5: manifesto no ar (colab @tokeniza, fixado) · D7: convite base + Carta #1 · D10: trial reels + colab Michel fechado + 5 podcasts com pitch · D14: primeira leitura de métricas do novo regime.

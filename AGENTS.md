@@ -8,9 +8,16 @@ Atrair **investidores de alta renda / qualificados** para a Tokeniza, usando o c
 
 Meta auxiliar: **20k seguidores no Instagram até 31/12/2026**.
 
+## Arquitetura (aprovada 31/07)
+
+- **Motor A — LinkedIn (60 dias):** leads agora. 15.899 seguidores = ICP dormindo.
+- **Motor B — Instagram:** placar 20k + descoberta (Reels, colabs, convite base Tokeniza).
+- **Funil unificado:** Carta do Investidor + Close Friends Sala do Investidor.
+- Fonte canônica dos docs estratégicos: Google Drive (espelho em `drive-mirror/`).
+
 ## Antes de qualquer entrega
 
-1. Ler `00-contexto/DECISOES.md` e `00-contexto/OBJETIVOS.md`
+1. Ler `00-contexto/DECISOES.md` e `01-estrategia/estrategia-v2-arthur.md`
 2. Passar conteúdo por `02-voz/impressao-digital-voz-arthur.md` e `02-voz/regua-de-voz-anti-padrao.md`
 3. Respeitar `07-guardrails/` (compliance, higiene de dados, sem promessa)
 

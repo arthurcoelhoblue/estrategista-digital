@@ -61,15 +61,21 @@ templates/       → templates de pauta, pulso, diagnóstico
 
 ---
 
+## Fonte canônica (Google Drive)
+
+Pasta: [Estratégia Arthur · Rumo aos 20k](https://drive.google.com/drive/folders/1wJsHhbXOgzV2EKVRV5UmdO657e2J7ncM)
+
+Espelho local: `drive-mirror/` · sync via `scripts/sync-drive-folder.js` (service account OpenClaw).
+
 ## Status atual
 
 - [x] Plano de crescimento v1
 - [x] Impressão digital de voz (corpus de reuniões de negócio)
 - [x] Arquitetura Arthur Avatar + KPIs de segurança
 - [x] Régua anti-padrão de IA / formato esqueleto
-- [ ] Diagnóstico completo Instagram + LinkedIn (aguardando acesso aos perfis)
+- [x] Diagnóstico Fase 0 (Drive · 31/07/2026) sincronizado
+- [x] Espelho Drive sincronizado no GitHub
 - [ ] Lote 1 de roteiros gravado e publicado
-- [ ] Espelho OpenClaw / Drive (opcional)
 - [ ] Automação semanal rodando no Cursor
 
 ---
