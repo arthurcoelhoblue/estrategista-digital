@@ -1,0 +1,41 @@
+# Secrets e ambiente
+.env
+.env.*
+!.env.example
+credentials.json
+**/secrets/**
+**/*token*
+**/*password*
+
+# Dados sensíveis / pessoais — NUNCA versionar
+**/terapia/**
+**/pessoal/**
+**/familia/**
+**/*therapy*
+**/*psicanalista*
+**/Arquivo 4/**
+**/transcripts-raw/**
+**/meetings-raw/**
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+!.cursor/rules/
+
+# Artefatos locais
+node_modules/
+dist/
+*.log
+.tmp/
+.cache/
+
+# Zips e mídia pesada
+*.zip
+*.mp4
+*.mov
+*.wav
+*.mp3

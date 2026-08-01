@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "note": "Sanitizado para uso de voz/marketing. Sem samples de terapia ou vida íntima. Corpus original tinha 304 arquivos; este export guarda só agregados de negócio.",
+    "updated": "2026-08-01",
+    "source": "knowledge-officer / openclaw"
+  },
+  "aggregates": {
+    "files": 304,
+    "total_duration_min": 12969,
+    "meetings_with_arthur": 299,
+    "arthur_total_words": 654966,
+    "arthur_total_turns": 17072,
+    "avg_words_per_turn": 38.4
+  },
+  "top_words": [
+    ["gente", 11872],
+    ["fazer", 3001],
+    ["tudo", 2379],
+    ["coisa", 2283],
+    ["tal", 2061],
+    ["acho", 1862],
+    ["sei", 1817],
+    ["pode", 1753],
+    ["até", 1570],
+    ["hoje", 1526],
+    ["mesmo", 1468],
+    ["faz", 1366],
+    ["entendeu", 1312],
+    ["vamos", 1242],
+    ["tenho", 1212],
+    ["ver", 1197],
+    ["são", 1098],
+    ["enfim", 1075],
+    ["dia", 1060],
+    ["negócio", 1036],
+    ["exemplo", 1009],
+    ["beleza", 984],
+    ["falar", 959],
+    ["oferta", 877],
+    ["empresa", 819],
+    ["michel", 809],
+    ["precisa", 727],
+    ["dinheiro", 698],
+    ["cliente", 597],
+    ["mercado", 572],
+    ["brasil", 515]
+  ],
+  "phrase_counts": [
+    ["cara", 9993],
+    ["assim", 6208],
+    ["tem que", 1773],
+    ["entendeu", 1312],
+    ["eu acho", 1267],
+    ["vamos", 1245],
+    ["precisa", 1077],
+    ["beleza", 984],
+    ["manda", 807],
+    ["eu quero", 392],
+    ["a gente precisa", 347],
+    ["faz sentido", 309],
+    ["fecha", 299],
+    ["não faz sentido", 82],
+    ["na prática", 42],
+    ["o ponto é", 17],
+    ["me preocupa", 16]
+  ],
+  "decision_filters": [
+    "economia",
+    "operacao",
+    "risco_retorno",
+    "timing",
+    "proxima_acao"
+  ],
+  "proprietary_metaphors": [
+    "trilho_e_trem",
+    "banco_imobiliario",
+    "marmita_vegetariana",
+    "pai_da_crianca",
+    "maratona_vs_100m",
+    "surfar_a_onda",
+    "poco_sem_fundo"
+  ],
+  "speaker_counts_top": [
+    ["Arthur Coelho", 17072],
+    ["Mychel Mendes", 6138],
+    ["Filipe Chagas", 3081],
+    ["Tiago Motta", 2463]
+  ],
+  "excluded_from_pipeline": [
+    "sessoes_terapia",
+    "conversas_familia_casamento",
+    "qualquer_arquivo_com_participante_psicanalista"
+  ]
+}
